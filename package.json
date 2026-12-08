@@ -1,0 +1,14 @@
+{
+  "name": "questiva-jamb-cbt",
+  "version": "1.0.0",
+  "description": "Offline JAMB UTME CBT practice app (1998-2026) with PIN-protected activation vault and PalmPay flow",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static web bundle ready for Capacitor/Android packaging'"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  }
+}
